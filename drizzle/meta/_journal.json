@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1778376224501,
+      "tag": "0000_oval_wolf_cub",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1778376335810,
+      "tag": "0001_amused_machine_man",
+      "breakpoints": true
+    }
+  ]
+}
